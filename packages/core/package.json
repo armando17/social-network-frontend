@@ -1,0 +1,16 @@
+{
+  "name": "@social-network/core",
+  "version": "1.0.0",
+  "private": true,
+  "main": "src/index.ts",
+  "types": "src/index.ts",
+  "peerDependencies": {
+    "react": ">=19.1.0 <20",
+    "@tanstack/react-query": "^5.0.0"
+  },
+  "dependencies": {
+    "@stomp/stompjs": "^7.3.0",
+    "axios": "^1.7.0",
+    "zustand": "^5.0.0"
+  }
+}
